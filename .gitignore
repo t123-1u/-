@@ -1,18 +1,35 @@
-# Build and Release Folders
+# Flash / ActionScript 项目
+
+# 编译输出目录
 bin-debug/
 bin-release/
 [Oo]bj/
 [Bb]in/
+output/
+deploy/
 
-# Other files and folders
-.settings/
-
-# Executables
+# 编译产物
 *.swf
+*.swc
 *.air
+
+# 打包安装包
 *.ipa
 *.apk
+*.exe
+*.dmg
+*.app
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# 开发工具临时文件
+.settings/
+.idea/
+Temp/
+tmp/
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# .project / .actionScriptProperties / .flexProperties 含编译器设置，保留不忽略
